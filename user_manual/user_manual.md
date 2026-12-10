@@ -34,6 +34,10 @@ Always use the latest release page; it redirects to the newest published version
 
 **Expected result:** The tray icon is present, and the assistant is running with no second copy.
 
+![KylinAssistant Overview window](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/01-overview.png)
+
+*Overview window with instance state, pending tasks, quick actions, and recent activity.*
+
 **Troubleshooting:**
 
 | Problem | Solution |
@@ -55,6 +59,10 @@ Always use the latest release page; it redirects to the newest published version
 4. To stop the plan before zero, select **Cancel** in the tab or in the tray menu.
 
 **Expected result:** If the countdown reaches zero, open applications are asked to close normally first, stubborn applications are force-closed after a grace period, and the machine shuts down cleanly. If you cancel, nothing is shut down.
+
+![Scheduled Shutdown tab](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/02-scheduled_shutdown.png)
+
+*Scheduled Shutdown tab with delay/time options, the active plan, and cancel control.*
 
 **Troubleshooting:**
 
@@ -79,6 +87,10 @@ Always use the latest release page; it redirects to the newest published version
 
 **Expected result:** Only the confirmed items are removed, a summary shows what was freed, and a removal record is kept. Nothing is deleted before the confirmation step.
 
+![Disk Cleanup tab](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/03-disk_clean.png)
+
+*Disk Cleanup tab with rule sets, preview controls, candidate table, and cleanup audit.*
+
 **Troubleshooting:**
 
 | Problem | Solution |
@@ -100,6 +112,10 @@ Always use the latest release page; it redirects to the newest published version
 4. Open the **Notes** tab later to read, copy, cut, rename, or delete notes.
 
 **Expected result:** The note is kept without a save button, survives restarts, and is visible from both the popup and the Notes tab. **Copy** keeps the note; **Cut** removes it after placing its content on the clipboard.
+
+![Notes tab](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/04-notes.png)
+
+*Notes tab with the note list, editor, and copy/cut/rename/delete actions.*
 
 **Troubleshooting:**
 
@@ -125,6 +141,14 @@ Always use the latest release page; it redirects to the newest published version
 
 **Expected result:** Local tools on the same machine can call `POST /v1/messages` with a client token. The bridge is off by default, binds only to `127.0.0.1`, and does not add a second process.
 
+![LLM Bridge service configuration](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/05-llm_bridge_service.png)
+
+*LLM Bridge service configuration with the bridge switch, listen port, and upstream profile.*
+
+![LLM Bridge client tokens and snippet](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/05-llm_bridge_token.png)
+
+*Client tokens and snippet view; token values stay masked until you explicitly reveal or copy them.*
+
 **Troubleshooting:**
 
 | Problem | Solution |
@@ -145,11 +169,31 @@ Always use the latest release page; it redirects to the newest published version
 
 **Expected result:** You can see what the assistant is doing at any time, and only an explicit Quit ends the process.
 
+![About page](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/07-about.png)
+
+*About page with product identity, version, local-only behavior, and account-free operation.*
+
 **Troubleshooting:**
 
 | Problem | Solution |
 |---------|----------|
 | Closing the window did not stop the app. | Expected: closing hides to tray. Choose **Quit** from the tray menu. |
+
+#### Task: Send feedback
+
+**Prerequisites:**
+- The main window is open.
+
+**Steps:**
+1. Select **Feedback** at the bottom of the navigation rail.
+2. Choose the feedback type, describe the issue or suggestion, and optionally enter your email.
+3. Select **Submit**.
+
+**Expected result:** The feedback form is submitted. Use it for product feedback; do not paste secrets, tokens, or private files into the form.
+
+![App Feedback form](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/08-feedback.png)
+
+*Feedback form with type, details, email, and submit controls.*
 
 ## Command-line User Guide
 
@@ -314,6 +358,10 @@ The examples below use `KylinAssistant` as the executable name. Substitute the n
 3. Changes apply immediately; there is no save button.
 
 **Expected result:** The assistant follows the chosen theme and startup behavior, and folder locations remain visible for review.
+
+![Settings page](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/06-settings.png)
+
+*Settings page with launch, default mode, theme, timezone, language, and folder locations.*
 
 **Troubleshooting:**
 

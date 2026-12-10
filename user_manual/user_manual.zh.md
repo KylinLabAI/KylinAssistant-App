@@ -34,6 +34,10 @@
 
 **预期结果：** 托盘图标存在，助手正在运行，且没有第二个副本。
 
+![麒麟助手概览窗口](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/01-overview.png)
+
+*概览窗口：实例状态、待处理任务、快捷操作与近期活动。*
+
 **常见问题：**
 
 | 问题 | 解决方案 |
@@ -55,6 +59,10 @@
 4. 在归零前取消时，在页面或托盘菜单中选择 **取消**。
 
 **预期结果：** 倒计时归零后，先请求打开的应用正常关闭，宽限期后强制关闭仍拒绝退出的应用，然后干净地关机。若已取消，则不会关机。
+
+![平滑关机页面](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/02-scheduled_shutdown.png)
+
+*平滑关机页面：延迟/指定时间选项、当前计划与取消按钮。*
 
 **常见问题：**
 
@@ -79,6 +87,10 @@
 
 **预期结果：** 只删除已确认的条目，结果摘要显示释放的空间，并保留删除记录。确认步骤之前不会删除任何内容。
 
+![磁盘清理页面](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/03-disk_clean.png)
+
+*磁盘清理页面：规则集、预览控件、候选项表格与清理审计入口。*
+
 **常见问题：**
 
 | 问题 | 解决方案 |
@@ -100,6 +112,10 @@
 4. 之后打开 **速记** 页面读取、复制、剪切、重命名或删除速记。
 
 **预期结果：** 内容无需保存按钮即可保留，重启后仍存在，并在弹窗与速记页面中同步可见。**复制** 会保留速记；**剪切** 会在把内容放入剪贴板后删除速记。
+
+![速记页面](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/04-notes.png)
+
+*速记页面：速记列表、编辑器以及复制、剪切、重命名和删除操作。*
 
 **常见问题：**
 
@@ -125,6 +141,14 @@
 
 **预期结果：** 本机工具可使用客户端令牌调用 `POST /v1/messages`。桥接默认关闭，只绑定 `127.0.0.1`，且不会增加第二个进程。
 
+![LLM 桥接服务配置](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/05-llm_bridge_service.png)
+
+*LLM 桥接服务配置：桥接开关、监听端口与上游配置。*
+
+![LLM 桥接客户端令牌与代码片段](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/05-llm_bridge_token.png)
+
+*客户端令牌与代码片段页面；令牌值默认隐藏，仅在明确揭示或复制时显示。*
+
 **常见问题：**
 
 | 问题 | 解决方案 |
@@ -145,11 +169,31 @@
 
 **预期结果：** 您可以随时查看助手正在做什么，且只有显式退出才会结束进程。
 
+![关于页面](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/07-about.png)
+
+*关于页面：产品标识、版本、仅本机运行与无需账号的说明。*
+
 **常见问题：**
 
 | 问题 | 解决方案 |
 |------|----------|
 | 关闭窗口没有停止应用。 | 预期行为：关闭只是隐藏到托盘。请从托盘菜单选择 **退出**。 |
+
+#### 任务：提交反馈
+
+**前提条件：**
+- 主窗口已打开。
+
+**操作步骤：**
+1. 在左侧导航栏底部选择 **反馈**。
+2. 选择反馈类型，详细描述问题或建议，并可填写邮箱。
+3. 选择 **提交**。
+
+**预期结果：** 反馈表单被提交。请勿在表单中粘贴密钥、令牌或私密文件内容。
+
+![应用反馈表单](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/08-feedback.png)
+
+*反馈表单：类型、详细描述、邮箱与提交按钮。*
 
 ## 命令行用户指南
 
@@ -314,6 +358,10 @@
 3. 更改立即生效；没有保存按钮。
 
 **预期结果：** 助手遵循所选主题与启动行为，目录位置可供查看。
+
+![设置页面](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/user_manual/resources/06-settings.png)
+
+*设置页面：登录时启动、默认模式、主题、时区、语言与目录位置。*
 
 **常见问题：**
 
