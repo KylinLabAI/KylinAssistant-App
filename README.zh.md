@@ -2,15 +2,17 @@
 
 [English](README.md)
 
-![麒麟助手 Logo](resources/logo_256.png)
+![麒麟助手 Logo](https://raw.githubusercontent.com/KylinLabAI/KylinAssistant-App/master/resources/logo_256.png)
 
-系统托盘常驻的单实例辅助工具集，以图形界面与命令行两种入口提供平滑定时关机与可预览的磁盘清理。
+系统托盘常驻的单实例辅助工具集，以图形界面与命令行两种入口提供平滑定时关机、安全磁盘清理（先预览后删除）、速记，以及本地 Anthropic 兼容的 LLM API 桥接。
 
 ## 功能特性
 
-- **系统托盘常驻的单标签窗口，托盘图标实时显示状态**
+- **系统托盘常驻的单窗口，左侧导航栏，托盘图标实时显示状态**
 - **平滑定时关机：按延迟或指定时刻，实时倒计时、随时取消，先优雅退出应用**
 - **规则驱动磁盘清理，先完整预览候选项，确认后才删除**
+- **速记：全局快捷键或命令行随时记录，内容仅保存在本机**
+- **可选的本地回环 LLM API 桥接（Anthropic 兼容）：支持命名上游配置、客户端令牌与原生 Anthropic 直通**
 - **所有动作均有命令行入口，覆盖无显示器机器**
 - **面向自动化的机器可读输出，支持「请求已接受」即时返回**
 - **GUI 与 CLI 共用同一运行实例，无重复副本与状态冲突**
@@ -18,10 +20,10 @@
 
 ## 发布状态
 
-官方版本尚未发布，敬请关注 GitHub / Gitee 的 Releases 页面获取最新动态。
+官方版本已在 GitHub 与 Gitee 发布页面提供，请前往下载最新版本。
 
-GitHub: https://github.com/KylinLabAI/KylinAssistant-App
-Gitee:  https://gitee.com/KylinLab/KylinAssistant-App
+GitHub（最新版）：https://github.com/KylinLabAI/KylinAssistant-App/releases/latest
+Gitee（最新版）：  https://gitee.com/KylinLab/KylinAssistant-App/releases/latest
 
 ## 简介
 

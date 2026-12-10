@@ -1,0 +1,23 @@
+{
+  "written_by": "app-release-doc-publisher",
+  "version": "v0.1.4",
+  "written": [
+    "README.md",
+    "README.zh.md",
+    "resources/logo_256.png",
+    "social/facebook.md",
+    "social/juejin.zh.md",
+    "social/linkedin.md",
+    "social/medium.md",
+    "social/reddit.md",
+    "social/resources/logo_256.png",
+    "social/tou-tiao.zh.md",
+    "social/twitter.md",
+    "social/wechat-official-account.zh.md",
+    "social/weibo.zh.md",
+    "social/zhihu.zh.md",
+    "user_manual/resources/logo_256.png",
+    "user_manual/user_manual.md",
+    "user_manual/user_manual.zh.md"
+  ]
+}
