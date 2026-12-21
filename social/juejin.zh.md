@@ -72,6 +72,6 @@ juejin_tags: ["麒麟助手", "效率工具", "命令行", "本地优先"]
 发布地址：
 
 - GitHub：https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 大家在开发中遇到过类似问题吗？评论区交流～

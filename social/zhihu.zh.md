@@ -45,6 +45,6 @@ author: "kylinlab.tech"
 v0.1.4 没有改变功能边界，适合关注稳定性的用户直接使用或升级。维护版本意味着已发布能力保持可用，而不是引入新工作流。
 
 - GitHub 发布页：https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee 发布页：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee 发布页：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 你在管理长期运行的机器时，更常遇到的是“不敢关机”还是“不敢清理”？欢迎讨论。

@@ -62,6 +62,6 @@ v0.1.4 是维护版本，没有用户可见的功能变更。它的意义在于�
 - 平滑关机、预览式清理、速记和本地桥接保持稳定。
 
 GitHub 发布：https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-Gitee 发布：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+Gitee 发布：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 大家在这个场景下有什么体验？欢迎评论区聊聊～

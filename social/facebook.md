@@ -33,6 +33,6 @@ No account, no cloud, no telemetry. v0.1.4 is a maintenance release, so the feat
 If you want to try it or upgrade:
 
 - GitHub: https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 Would a tray assistant like this help with your end-of-day routine?

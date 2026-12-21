@@ -49,4 +49,4 @@ cover_summary: "v0.1.4 维护版发布：一个托盘助手，图形界面与命
 v0.1.4 是维护版本，没有用户可见的功能变更；当前功能集保持稳定。想升级或首次安装，请前往发布页获取最新版本。
 
 - GitHub：https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5

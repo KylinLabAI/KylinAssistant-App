@@ -48,7 +48,7 @@ I'm interested in how others handle graceful shutdown and safe cleanup on unatte
 ## Links
 
 - GitHub v0.1.4: https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee v0.1.4: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee v0.1.4: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 ---
 

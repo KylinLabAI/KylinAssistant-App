@@ -45,6 +45,6 @@ v0.1.4 is a maintenance release with no user-facing feature changes. It keeps th
 Release links:
 
 - GitHub: https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 I'd love to hear how others handle clean shutdown and local disk hygiene in unattended workflows. What has worked for you?

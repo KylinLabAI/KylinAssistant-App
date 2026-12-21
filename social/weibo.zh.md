@@ -21,6 +21,6 @@ hashtags: ["#麒麟助手", "#KylinAssistant", "#效率工具", "#本地工具"]
 🔹 可选 LLM 桥接：默认关闭、仅回环、令牌认证
 
 下载：https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-国内镜像：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+国内镜像：https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 #麒麟助手 #KylinAssistant #效率工具 #本地工具

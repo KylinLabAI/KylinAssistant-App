@@ -66,6 +66,6 @@ The plug-in style task organization leaves room for more everyday tools without 
 If you want to try it or upgrade:
 
 - GitHub: https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-- Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+- Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 A quiet tool should end the workday with you, not make you wait for it.

@@ -44,6 +44,6 @@ Automation-friendly:
 v0.1.4: maintenance release, no user-facing changes.
 
 GitHub: https://github.com/KylinLabAI/KylinAssistant-App/releases/tag/v0.1.4
-Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.4
+Gitee: https://gitee.com/KylinLab/KylinAssistant-App/releases/tag/v0.1.5
 
 How do you end long jobs? #Productivity #CLI #LocalTools
