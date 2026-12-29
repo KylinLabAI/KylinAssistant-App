@@ -30,7 +30,7 @@ Always use the latest release page; it redirects to the newest published version
 1. Run the downloaded executable.
    - You will see: the assistant starts in the system tray; the main window does not open by itself.
 2. Click the tray icon and choose **Show window**.
-   - You will see: one window with a left navigation rail: Overview, Scheduled Shutdown, Disk Cleanup, Notes, LLM Bridge, Settings, and About.
+   - You will see: one window with a left navigation rail: Overview, Scheduled Shutdown, Disk Cleanup, Notes, LLM Bridge, Account, Settings, and About.
 
 **Expected result:** The tray icon is present, and the assistant is running with no second copy.
 
@@ -158,6 +158,31 @@ Always use the latest release page; it redirects to the newest published version
 | The upstream URL is rejected. | Non-loopback HTTP URLs are not allowed; use HTTPS for remote upstreams. |
 | A profile switch fails. | The previous active profile is kept; check the inline error and try again. |
 
+#### Task: Manage your account and license
+
+**Prerequisites:**
+- The assistant is running.
+- The account service is enabled in this build (otherwise the tab says account features are not enabled in this build).
+
+**Steps:**
+1. Open **Account** in the left navigation rail.
+   - You will see: the **Service**, **Device**, **Account** and **License** rows with the current state written in text.
+2. To activate a license on this device, select **Enter a license key**, paste the key, and confirm.
+3. To sign in with an existing account, select **Sign in**, enter your email or phone and password, and confirm.
+4. To create a new account, select **Create a new account** (or **Use an existing account** to attach this device to an existing account), fill in the details, and select **Continue**.
+5. To sign out, select **Sign out**.
+
+**Expected result:** The License row shows the current state — Active, Trial, Expired, Revoked or No license — with the expiry date when known. When the service cannot be reached the page says so in text and offers Retry; when a saved entitlement is available the page notes that the assistant is working offline (offline grace).
+
+**Troubleshooting:**
+
+| Problem | Solution |
+|---------|----------|
+| The tab says account features are not enabled in this build. | This build was made without the account service configured; every other tool is unaffected. |
+| The service shows Not reachable. | Check the network connection and select Retry. Shutdown, cleanup, notes and the LLM bridge still work. |
+| Sign-in fails with incorrect details. | Check the email or phone and password; after too many attempts, wait a moment and try again. |
+| A license key cannot be activated. | Check that the key was copied in full and belongs to this product. Keep the key safe — it is the only way to restore the license on another device. |
+
 #### Task: Check status and quit
 
 **Prerequisites:**
@@ -171,7 +196,7 @@ Always use the latest release page; it redirects to the newest published version
 
 ![About page](https://gitee.com/KylinLab/KylinAssistant-App/raw/master/user_manual/resources/07-about.png)
 
-*About page with product identity, version, local-only behavior, and account-free operation.*
+*About page with product identity, version, and local-first behavior.*
 
 **Troubleshooting:**
 
@@ -387,3 +412,5 @@ The examples below use `KylinAssistant` as the executable name. Substitute the n
 | Instance | The single running copy of KylinAssistant shared by GUI and CLI. |
 | Rule set | A named group of cleanup targets, such as temporary files or old logs. |
 | Client token | A local credential required by the optional LLM API bridge. |
+| License key | The key you enter in the Account tab to activate a license on this device. |
+| Offline grace | A period in which a saved entitlement keeps working while the account service is unreachable. |

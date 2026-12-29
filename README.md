@@ -16,7 +16,8 @@ A tray-resident, single-instance daily assistant that schedules smooth shutdowns
 - **Command-line mode for every action, including headless machines**
 - **Machine-readable output and a "request accepted" instant-return mode**
 - **One shared running instance for GUI and CLI — no duplicate state**
-- **Plugin-style task organization; no account, no cloud, no telemetry; deletions logged**
+- **Optional account and license: view service, device and license status; sign in, create an account or activate a license key — every tool works without one**
+- **Plugin-style task organization; no telemetry; deletions logged**
 
 ## Release Status
 
